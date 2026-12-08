@@ -126,8 +126,8 @@
 <script>
   const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbz1viSsMr-yLhx146zzonHCKl4Qdp-YD6c98GcZpTqgh_6zpSixejNuQHnZMfmMq6R0Sw/exec";
 
-  let globalStudentInfo = null;
-  let globalOriginalCourses = [];
+  let globalStudentInfo = null; // 存放目前登入／查詢成功的學生基本資料
+  let globalOriginalCourses = []; // 存放後端回傳的「原始重補修科目清單」（陣列）
 
   function toggleLoading(show) {
     const overlay = document.getElementById("loading-overlay");
